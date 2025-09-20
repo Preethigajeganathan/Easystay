@@ -3,8 +3,7 @@
 ## Project Overview
 
 **EasyStay** is a modern web application designed to simplify booking and managing accommodations. This project demonstrates a full-stack setup using modern web technologies, making it ideal for learning and showcasing web development skills.
-
-**URL:** [Your Deployed URL Here]  
+  
 
 ---
 
@@ -36,3 +35,28 @@ npm install
 
 # Step 4: Start the development server
 npm run dev
+```
+The application will run locally with auto-reloading on code changes.
+
+---
+
+##Deployment
+
+You can deploy the project using hosting services such as Vercel, Netlify, or GitHub Pages.
+
+---
+
+##Project Structure
+
+```php
+EasyStay/
+├── public/                # Static assets such as images, icons
+├── src/                   # All React components and pages
+│   ├── components/        # Reusable UI components
+│   ├── pages/             # Application pages
+│   ├── App.tsx            # Main application component
+│   └── main.tsx           # Entry point
+├── package.json           # Project dependencies and scripts
+├── tsconfig.json          # TypeScript configuration
+├── tailwind.config.js     # Tailwind CSS configuration
+└── README.md              # Project documentation
